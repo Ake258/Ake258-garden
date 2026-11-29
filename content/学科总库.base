@@ -19,10 +19,10 @@ views:
       - file.name
       - 对象类型
   - type: table
-    name: 1.01牙体牙髓绪论
+    name: 01牙体牙髓绪论
     filters:
       and:
-        - 章节.contains("1.01牙体牙髓绪论")
+        - 章节.contains("01牙体牙髓绪论")
     order:
       - file.name
       - 对象类型
@@ -31,10 +31,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.01牙周绪论
+    name: 01牙周绪论
     filters:
       and:
-        - 章节.contains("2.01牙周绪论")
+        - 章节.contains("01牙周绪论")
     order:
       - file.name
       - 对象类型
@@ -43,10 +43,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.02牙周组织的应用解剖和生理
+    name: 02牙周组织的应用解剖和生理
     filters:
       and:
-        - 章节.contains("2.02牙周组织的应用解剖和生理")
+        - 章节.contains("02牙周组织的应用解剖和生理")
     order:
       - file.name
       - 对象类型
@@ -55,10 +55,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.03牙周病的分类和流行病学
+    name: 03牙周病的分类和流行病学
     filters:
       and:
-        - 章节.contains("2.03牙周病的分类和流行病学")
+        - 章节.contains("03牙周病的分类和流行病学")
     order:
       - file.name
       - 对象类型
@@ -67,10 +67,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.04牙周病微生物学
+    name: 04牙周病微生物学
     filters:
       and:
-        - 章节.contains("2.04牙周病微生物学")
+        - 章节.contains("04牙周病微生物学")
     order:
       - file.name
       - 对象类型
@@ -79,10 +79,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.05牙周病的局部促进因素
+    name: 05牙周病的局部促进因素
     filters:
       and:
-        - 章节.contains("2.05牙周病的局部促进因素")
+        - 章节.contains("05牙周病的局部促进因素")
     order:
       - file.name
       - 对象类型
@@ -91,10 +91,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.06牙周病宿主的免疫炎症反应的促进因素
+    name: 06牙周病宿主的免疫炎症反应的促进因素
     filters:
       and:
-        - 章节.contains("2.06牙周病宿主的免疫炎症反应的促进因素")
+        - 章节.contains("06牙周病宿主的免疫炎症反应的促进因素")
     order:
       - file.name
       - 对象类型
@@ -103,10 +103,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 3.01口外绪论
+    name: 01口外绪论
     filters:
       and:
-        - 章节.contains("3.01口外绪论")
+        - 章节.contains("01口外绪论")
     order:
       - file.name
       - 对象类型
@@ -115,10 +115,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 4.01修复绪论
+    name: 01修复绪论
     filters:
       and:
-        - 章节.contains("4.01修复绪论")
+        - 章节.contains("01修复绪论")
     order:
       - file.name
       - 对象类型
@@ -127,10 +127,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 4.02临床接诊
+    name: 02临床接诊
     filters:
       and:
-        - 章节.contains("4.02临床接诊")
+        - 章节.contains("02临床接诊")
     order:
       - file.name
       - 对象类型
@@ -139,10 +139,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 4.03牙体缺损的修复
+    name: 03牙体缺损的修复
     filters:
       and:
-        - 章节.contains("4.03牙体缺损的修复")
+        - 章节.contains("03牙体缺损的修复")
     order:
       - file.name
       - 对象类型
@@ -151,10 +151,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 4.04牙列缺损的固定局部义齿修复
+    name: 04牙列缺损的固定局部义齿修复
     filters:
       and:
-        - 章节.contains("4.04牙列缺损的固定局部义齿修复")
+        - 章节.contains("04牙列缺损的固定局部义齿修复")
     order:
       - file.name
       - 对象类型
@@ -163,10 +163,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 4.05牙列缺损的可摘局部义齿修复
+    name: 05牙列缺损的可摘局部义齿修复
     filters:
       and:
-        - 章节.contains("4.05牙列缺损的可摘局部义齿修复")
+        - 章节.contains("05牙列缺损的可摘局部义齿修复")
     order:
       - file.name
       - 对象类型
@@ -175,10 +175,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 4.06牙列缺失的全口义齿修复
+    name: 06牙列缺失的全口义齿修复
     filters:
       and:
-        - 章节.contains("4.06牙列缺失的全口义齿修复")
+        - 章节.contains("06牙列缺失的全口义齿修复")
     order:
       - file.name
       - 对象类型
@@ -187,10 +187,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 4.07种植义齿
+    name: 07种植义齿
     filters:
       and:
-        - 章节.contains("4.07种植义齿")
+        - 章节.contains("07种植义齿")
     order:
       - file.name
       - 对象类型
@@ -199,10 +199,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 5.01正畸绪论
+    name: 01正畸绪论
     filters:
       and:
-        - 章节.contains("5.01正畸绪论")
+        - 章节.contains("01正畸绪论")
     order:
       - file.name
       - 对象类型
@@ -211,10 +211,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 6.01种植绪论
+    name: 01种植绪论
     filters:
       and:
-        - 章节.contains("6.01种植绪论")
+        - 章节.contains("01种植绪论")
     order:
       - file.name
       - 对象类型
@@ -223,10 +223,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 7.01口解绪论
+    name: 01口解绪论
     filters:
       and:
-        - 章节.contains("7.01口解绪论")
+        - 章节.contains("01口解绪论")
     order:
       - file.name
       - 对象类型
@@ -235,10 +235,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 7.02牙体解剖生理
+    name: 02牙体解剖生理
     filters:
       and:
-        - 章节.contains("7.02牙体解剖生理")
+        - 章节.contains("02牙体解剖生理")
     order:
       - file.name
       - 对象类型
@@ -247,10 +247,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 7.03牙列、𬌗与颌位
+    name: 03牙列、𬌗与颌位
     filters:
       and:
-        - 章节.contains("7.03牙列、𬌗与颌位")
+        - 章节.contains("03牙列、𬌗与颌位")
     order:
       - file.name
       - 对象类型
@@ -259,10 +259,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 7.04口腔颌面颈部系统解剖
+    name: 04口腔颌面颈部系统解剖
     filters:
       and:
-        - 章节.contains("7.04口腔颌面颈部系统解剖")
+        - 章节.contains("04口腔颌面颈部系统解剖")
     order:
       - file.name
       - 对象类型
@@ -271,10 +271,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 7.05口腔颌面颈部局部解剖
+    name: 05口腔颌面颈部局部解剖
     filters:
       and:
-        - 章节.contains("7.05口腔颌面颈部局部解剖")
+        - 章节.contains("05口腔颌面颈部局部解剖")
     order:
       - file.name
       - 对象类型
@@ -283,10 +283,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 7.06颅部局部解剖
+    name: 06颅部局部解剖
     filters:
       and:
-        - 章节.contains("7.06颅部局部解剖")
+        - 章节.contains("06颅部局部解剖")
     order:
       - file.name
       - 对象类型
@@ -295,10 +295,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 7.07口腔颌面部断面解剖
+    name: 07口腔颌面部断面解剖
     filters:
       and:
-        - 章节.contains("7.07口腔颌面部断面解剖")
+        - 章节.contains("07口腔颌面部断面解剖")
     order:
       - file.name
       - 对象类型
@@ -307,10 +307,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 7.08口腔功能
+    name: 08口腔功能
     filters:
       and:
-        - 章节.contains("7.08口腔功能")
+        - 章节.contains("08口腔功能")
     order:
       - file.name
       - 对象类型
@@ -319,10 +319,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.07牙周病的主要症状和临床病理
+    name: 07牙周病的主要症状和临床病理
     filters:
       and:
-        - 章节.contains("2.07牙周病的主要症状和临床病理")
+        - 章节.contains("07牙周病的主要症状和临床病理")
     order:
       - file.name
       - 对象类型
@@ -331,10 +331,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.08牙周病的检查和诊断
+    name: 08牙周病的检查和诊断
     filters:
       and:
-        - 章节.contains("2.08牙周病的检查和诊断")
+        - 章节.contains("08牙周病的检查和诊断")
     order:
       - file.name
       - 对象类型
@@ -343,10 +343,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.09牙龈病
+    name: 09牙龈病
     filters:
       and:
-        - 章节.contains("2.09牙龈病")
+        - 章节.contains("09牙龈病")
     order:
       - file.name
       - 对象类型
@@ -355,10 +355,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.10牙周炎
+    name: 10牙周炎
     filters:
       and:
-        - 章节.contains("2.10牙周炎")
+        - 章节.contains("10牙周炎")
     order:
       - file.name
       - 对象类型
@@ -367,10 +367,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.11牙周炎的伴发病变
+    name: 11牙周炎的伴发病变
     filters:
       and:
-        - 章节.contains("2.11牙周炎的伴发病变")
+        - 章节.contains("11牙周炎的伴发病变")
     order:
       - file.name
       - 对象类型
@@ -379,10 +379,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.12牙周医学
+    name: 12牙周医学
     filters:
       and:
-        - 章节.contains("2.12牙周医学")
+        - 章节.contains("12牙周医学")
     order:
       - file.name
       - 对象类型
@@ -391,10 +391,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.13牙周病的危险因素评估和预后
+    name: 13牙周病的危险因素评估和预后
     filters:
       and:
-        - 章节.contains("2.13牙周病的危险因素评估和预后")
+        - 章节.contains("13牙周病的危险因素评估和预后")
     order:
       - file.name
       - 对象类型
@@ -403,10 +403,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.14牙周病的治疗计划
+    name: 14牙周病的治疗计划
     filters:
       and:
-        - 章节.contains("2.14牙周病的治疗计划")
+        - 章节.contains("14牙周病的治疗计划")
     order:
       - file.name
       - 对象类型
@@ -415,10 +415,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.15牙周基础治疗
+    name: 15牙周基础治疗
     filters:
       and:
-        - 章节.contains("2.15牙周基础治疗")
+        - 章节.contains("15牙周基础治疗")
     order:
       - file.name
       - 对象类型
@@ -427,10 +427,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.16牙周病的药物治疗
+    name: 16牙周病的药物治疗
     filters:
       and:
-        - 章节.contains("2.16牙周病的药物治疗")
+        - 章节.contains("16牙周病的药物治疗")
     order:
       - file.name
       - 对象类型
@@ -439,10 +439,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.17牙周病的手术治疗
+    name: 17牙周病的手术治疗
     filters:
       and:
-        - 章节.contains("2.17牙周病的手术治疗")
+        - 章节.contains("17牙周病的手术治疗")
     order:
       - file.name
       - 对象类型
@@ -451,10 +451,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.18牙周病的疗效维护和预防
+    name: 18牙周病的疗效维护和预防
     filters:
       and:
-        - 章节.contains("2.18牙周病的疗效维护和预防")
+        - 章节.contains("18牙周病的疗效维护和预防")
     order:
       - file.name
       - 对象类型
@@ -463,10 +463,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.19牙周健康与修复治疗和正畸治疗的关系
+    name: 19牙周健康与修复治疗和正畸治疗的关系
     filters:
       and:
-        - 章节.contains("2.19牙周健康与修复治疗和正畸治疗的关系")
+        - 章节.contains("19牙周健康与修复治疗和正畸治疗的关系")
     order:
       - file.name
       - 对象类型
@@ -475,10 +475,154 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: 2.20种植体周组织及其疾病
+    name: 20种植体周围组织及其疾病
     filters:
       and:
-        - 章节.contains("2.20种植体周组织及其疾病")
+        - 章节.contains("20种植体周围组织及其疾病")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 02口腔颌面外科基本知识及基本技术
+    filters:
+      and:
+        - 章节.contains("02口腔颌面外科基本知识及基本技术")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 03麻醉与镇痛
+    filters:
+      and:
+        - 章节.contains("03麻醉与镇痛")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 04牙及牙槽外科
+    filters:
+      and:
+        - 章节.contains("04牙及牙槽外科")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 06口腔颌面部感染
+    filters:
+      and:
+        - 章节.contains("06口腔颌面部感染")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 07口腔颌面部创伤
+    filters:
+      and:
+        - 章节.contains("07口腔颌面部创伤")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 08口腔颌面部肿瘤及瘤样病变
+    filters:
+      and:
+        - 章节.contains("08口腔颌面部肿瘤及瘤样病变")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 09唾液腺疾病
+    filters:
+      and:
+        - 章节.contains("09唾液腺疾病")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 10颞下颌关节疾病
+    filters:
+      and:
+        - 章节.contains("10颞下颌关节疾病")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 11颌面部神经疾病
+    filters:
+      and:
+        - 章节.contains("11颌面部神经疾病")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 12先天性唇裂和腭裂
+    filters:
+      and:
+        - 章节.contains("12先天性唇裂和腭裂")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 13牙颌面畸形
+    filters:
+      and:
+        - 章节.contains("13牙颌面畸形")
+    order:
+      - file.name
+      - 对象类型
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 14口腔颌面部后天畸形和缺损
+    filters:
+      and:
+        - 章节.contains("14口腔颌面部后天畸形和缺损")
     order:
       - file.name
       - 对象类型

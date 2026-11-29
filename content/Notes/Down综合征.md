@@ -4,7 +4,7 @@ updated: 26-11-18 21:28
 学科:
   - 牙周病学
 章节:
-  - "[[2.10牙周炎]]"
+  - "[[10牙周炎]]"
 对象类型:
   - 疾病
 aliases: [trisomy 21 syndrome, mongolism, Down syndrome, 先天愚型, 21 三体综合征]
