@@ -1,0 +1,77 @@
+filters:
+  and:
+    - file.inFolder("01Projects/背诵模板")
+    - file.ext == "md"
+formulas:
+  排期: if(note["sr-due"], if(note["sr-due"] < today(), "逾期", if(note["sr-due"] == today(), "今日到期", "已排期")), "未排期")
+properties:
+  科目:
+    displayName: 科目
+  专题:
+    displayName: 专题
+  sr-due:
+    displayName: 下次复习
+  sr-interval:
+    displayName: 间隔(天)
+  sr-ease:
+    displayName: 难度因子
+  formula.排期:
+    displayName: 排期
+views:
+  - type: table
+    name: 总览
+    groupBy:
+      property: 科目
+      direction: ASC
+    order:
+      - file.name
+      - 专题
+      - formula.排期
+      - sr-due
+      - sr-interval
+      - sr-ease
+    sort:
+      - property: sr-ease
+        direction: ASC
+      - property: sr-due
+        direction: ASC
+    columnSize:
+      formula.排期: 69
+  - type: table
+    name: 今日待背
+    filters:
+      and:
+        - note["sr-due"] <= today()
+    order:
+      - file.name
+      - 科目
+      - 专题
+      - formula.排期
+      - sr-due
+      - sr-interval
+      - sr-ease
+    sort:
+      - property: sr-due
+        direction: ASC
+  - type: table
+    name: 未开始
+    filters:
+      and:
+        - '!note["sr-due"]'
+    order:
+      - file.name
+      - 科目
+      - 专题
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: kanban
+    name: 按科目看板
+    groupBy:
+      property: 科目
+      direction: ASC
+    order:
+      - file.name
+      - 专题
+      - formula.排期
+      - sr-due
