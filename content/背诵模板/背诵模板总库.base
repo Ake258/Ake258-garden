@@ -31,6 +31,8 @@ views:
       - sr-interval
       - sr-ease
     sort:
+      - property: file.name
+        direction: ASC
       - property: sr-ease
         direction: ASC
       - property: sr-due
